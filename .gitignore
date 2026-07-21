@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model / local artifacts
+checkpoints/*.pt
+figures/*.png
+figures/*.pdf
+
+# Local data leftovers (dataset now comes from Kaggle Hub cache)
+archive/
+
+# Kaggle credentials (never commit)
+.kaggle/
+kaggle.json
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
